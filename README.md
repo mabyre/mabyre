@@ -37,10 +37,10 @@ Software in Python for technical traders and fondamental analysis :
 TradingInPython Plateform's Documentation :
 - [TradingInPython's Doc](https://trading-in-python.sodevlog.com/)
 
-Blog dedicated to the software solution :
+Blog dedicated to the software solution with MkDocs :
 - [Trading and data analyses](https://www.trading-et-data-analyses.com/)
 
-### My Blogs
+### My Blogs on software development
 
 - [C#.NET](https://csharp-dotnet.sodevlog.com/)
 - [ASP.NET C#](https://asp-dotnet-csharp.sodevlog.com/)
